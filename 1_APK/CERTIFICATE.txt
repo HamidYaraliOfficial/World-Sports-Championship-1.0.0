@@ -1,0 +1,16 @@
+World Sports Championship 1.0.0 - signing certificate of the APK
+============================================================
+File            : WorldSportsChampionship-1.0.0.apk  (0.42 MB)
+APK SHA-256     : 25aba7cd55842e6d776038221ef49e0de2736f52578cc45596ab8d9885316e99
+Package         : com.hamidyarali.worldsportschampionship   versionName 1.0.0   versionCode 10000
+minSdk / target : 24 / 34 (Android 7.0+)
+Permissions     : none
+Certificate     : CN=Hamid Yarali, OU=World Sports Championship, O=Hamid Yarali
+Valid           : Tue Dec 08 02:11:47 PST 2026 until: Thu Oct 16 03:11:47 PDT 2059
+SHA-256 (cert)  : 6E:53:01:D3:14:0E:87:37:01:29:48:D5:E3:73:37:9C:D9:4D:40:A2:CB:FD:93:58:F0:E1:4C:AC:23:09:B5:0E
+SHA-1   (cert)  : 5F:0B:E8:09:5F:46:3C:47:D6:EA:28:4E:9E:35:A2:78:6B:29:9F:C8
+Key             : RSA 4096-bit, release key (not a debug key)
+Signature schemes: v1 (checked with jarsigner), v2 and v3 (checked with uber-apk-signer 1.3.0 / apksigner library); zipalign verified
+Static checks   : scripts/verify-apk.mjs (no uses-permission, debuggable=false, assets identical to the build)
+
+Not tested on a real phone. Please install it on a real device before publishing.
